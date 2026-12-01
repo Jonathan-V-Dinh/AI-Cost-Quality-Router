@@ -16,7 +16,7 @@ BUDGETS = (10, 20, 40)  # USD per 1,000 requests
 SEED = 42
 RANDOM_TRIALS = 200
 
-
+#
 def word_counts(rows):
     return np.array([len(row[0].split()) for row in rows])
 
